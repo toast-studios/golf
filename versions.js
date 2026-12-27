@@ -15,7 +15,7 @@ window.VERSIONS=[
   "text": "Pick a club, take your line, hit. Watch the meter: any shot can go wrong.",
   "start": "[data-versions]",
   "top": true,
-  "js": "assets/index-iB7yx42V.js",
+  "js": "assets/index-iB7yx42V-golf.js",
   "css": "assets/index--fKm2yqZ.css",
   "body": "<main id=\"app\" class=\"s\"><div id=\"gl\"></div><div id=\"look\" style=\"display:none\"></div><div id=\"tags\"></div><div id=\"side\"></div><div id=\"note\" aria-live=\"polite\"></div><div id=\"mom\" aria-live=\"polite\"></div><div id=\"pan\"></div><div id=\"top\"></div><div id=\"clk\"></div><div id=\"over\"></div></main>"
  },
